@@ -1,0 +1,21 @@
+We are hiring a Junior Python Developer to join our backend engineering team.
+
+The role focuses on building scalable REST APIs, maintaining PostgreSQL databases, and deploying services with Docker. The developer will collaborate with a small agile team and contribute to backend features used by internal and customer-facing applications.
+
+Required skills include Python, Git, Docker, AWS, REST API, PostgreSQL, and Flask experience.
+
+Responsibilities:
+- Design and implement REST API endpoints using Python and Flask
+- Write clean, maintainable backend code with Git version control
+- Work with PostgreSQL databases and basic query optimization
+- Build and deploy services using Docker
+- Support cloud deployment tasks on AWS
+- Participate in code reviews and agile sprint planning
+
+Qualifications:
+- Strong understanding of Python backend development
+- Experience with API development and relational databases
+- Familiarity with Git-based team workflows
+- Willingness to learn cloud and DevOps practices
+
+This is an entry-level backend role suitable for students, interns, and fresh graduates who want practical API development experience.

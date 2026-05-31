@@ -1,0 +1,114 @@
+{
+  "categories": {
+    "programming_languages": [
+      {"name": "python", "aliases": ["python"]},
+      {"name": "java", "aliases": ["java"]},
+      {"name": "javascript", "aliases": ["javascript", "js"]},
+      {"name": "typescript", "aliases": ["typescript", "ts"]},
+      {"name": "c", "aliases": ["c"]},
+      {"name": "c++", "aliases": ["c++"]},
+      {"name": "c#", "aliases": ["c#", "c sharp"]},
+      {"name": "php", "aliases": ["php"]},
+      {"name": "ruby", "aliases": ["ruby"]},
+      {"name": "swift", "aliases": ["swift"]},
+      {"name": "kotlin", "aliases": ["kotlin"]},
+      {"name": "dart", "aliases": ["dart"]},
+      {"name": "go", "aliases": ["go", "golang"]},
+      {"name": "rust", "aliases": ["rust"]},
+      {"name": "sql", "aliases": ["sql"]}
+    ],
+    "web_frontend": [
+      {"name": "html", "aliases": ["html", "html5"]},
+      {"name": "css", "aliases": ["css", "css3"]},
+      {"name": "react", "aliases": ["react", "react.js", "reactjs"]},
+      {"name": "angular", "aliases": ["angular", "angularjs"]},
+      {"name": "vue.js", "aliases": ["vue.js", "vue", "vuejs"]},
+      {"name": "next.js", "aliases": ["next.js", "nextjs"]},
+      {"name": "bootstrap", "aliases": ["bootstrap"]},
+      {"name": "tailwind css", "aliases": ["tailwind css", "tailwindcss", "tailwind"]}
+    ],
+    "backend_frameworks": [
+      {"name": "django", "aliases": ["django"]},
+      {"name": "flask", "aliases": ["flask"]},
+      {"name": "fastapi", "aliases": ["fastapi"]},
+      {"name": "node.js", "aliases": ["node.js", "nodejs"]},
+      {"name": "express.js", "aliases": ["express.js", "express", "expressjs"]},
+      {"name": "spring boot", "aliases": ["spring boot", "springboot"]},
+      {"name": "laravel", "aliases": ["laravel"]},
+      {"name": "rest api", "aliases": ["rest api", "rest apis", "restful api", "restful apis"]},
+      {"name": "graphql", "aliases": ["graphql"]}
+    ],
+    "mobile_development": [
+      {"name": "android", "aliases": ["android"]},
+      {"name": "ios", "aliases": ["ios"]},
+      {"name": "flutter", "aliases": ["flutter"]},
+      {"name": "react native", "aliases": ["react native", "react-native"]},
+      {"name": "swiftui", "aliases": ["swiftui", "swift ui"]},
+      {"name": "jetpack compose", "aliases": ["jetpack compose", "jetpack-compose"]}
+    ],
+    "databases": [
+      {"name": "mysql", "aliases": ["mysql"]},
+      {"name": "postgresql", "aliases": ["postgresql", "postgres"]},
+      {"name": "mongodb", "aliases": ["mongodb", "mongo"]},
+      {"name": "sqlite", "aliases": ["sqlite"]},
+      {"name": "firebase", "aliases": ["firebase"]},
+      {"name": "redis", "aliases": ["redis"]},
+      {"name": "oracle", "aliases": ["oracle", "oracle database"]},
+      {"name": "sql server", "aliases": ["sql server", "microsoft sql server", "mssql"]}
+    ],
+    "data_and_ai": [
+      {"name": "machine learning", "aliases": ["machine learning", "ml"]},
+      {"name": "deep learning", "aliases": ["deep learning", "dl"]},
+      {"name": "data analysis", "aliases": ["data analysis", "data analytics"]},
+      {"name": "pandas", "aliases": ["pandas"]},
+      {"name": "numpy", "aliases": ["numpy"]},
+      {"name": "scikit-learn", "aliases": ["scikit-learn", "sklearn"]},
+      {"name": "tensorflow", "aliases": ["tensorflow"]},
+      {"name": "pytorch", "aliases": ["pytorch", "torch"]},
+      {"name": "opencv", "aliases": ["opencv", "open cv"]},
+      {"name": "natural language processing", "aliases": ["natural language processing", "nlp"]},
+      {"name": "power bi", "aliases": ["power bi", "powerbi"]},
+      {"name": "tableau", "aliases": ["tableau"]}
+    ],
+    "cloud_and_devops": [
+      {"name": "aws", "aliases": ["aws", "amazon web services"]},
+      {"name": "azure", "aliases": ["azure", "microsoft azure"]},
+      {"name": "google cloud platform", "aliases": ["google cloud platform", "gcp"]},
+      {"name": "docker", "aliases": ["docker"]},
+      {"name": "kubernetes", "aliases": ["kubernetes", "k8s"]},
+      {"name": "git", "aliases": ["git"]},
+      {"name": "github", "aliases": ["github"]},
+      {"name": "gitlab", "aliases": ["gitlab"]},
+      {"name": "ci/cd", "aliases": ["ci/cd", "continuous integration", "continuous deployment"]},
+      {"name": "linux", "aliases": ["linux"]},
+      {"name": "bash", "aliases": ["bash", "shell scripting"]}
+    ],
+    "testing_and_tools": [
+      {"name": "pytest", "aliases": ["pytest"]},
+      {"name": "unit testing", "aliases": ["unit testing", "unit tests"]},
+      {"name": "selenium", "aliases": ["selenium"]},
+      {"name": "postman", "aliases": ["postman"]},
+      {"name": "jira", "aliases": ["jira"]},
+      {"name": "agile", "aliases": ["agile"]},
+      {"name": "scrum", "aliases": ["scrum"]},
+      {"name": "visual studio code", "aliases": ["visual studio code", "vscode", "vs code"]},
+      {"name": "pycharm", "aliases": ["pycharm"]}
+    ],
+    "design_and_product": [
+      {"name": "figma", "aliases": ["figma"]},
+      {"name": "adobe xd", "aliases": ["adobe xd", "xd"]},
+      {"name": "ui design", "aliases": ["ui design", "user interface design"]},
+      {"name": "ux design", "aliases": ["ux design", "user experience design"]},
+      {"name": "wireframing", "aliases": ["wireframing", "wireframes"]}
+    ],
+    "soft_skills": [
+      {"name": "communication", "aliases": ["communication"]},
+      {"name": "teamwork", "aliases": ["teamwork", "team work"]},
+      {"name": "leadership", "aliases": ["leadership"]},
+      {"name": "problem solving", "aliases": ["problem solving", "problem-solving"]},
+      {"name": "time management", "aliases": ["time management"]},
+      {"name": "critical thinking", "aliases": ["critical thinking"]},
+      {"name": "adaptability", "aliases": ["adaptability"]}
+    ]
+  }
+}
